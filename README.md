@@ -10,5 +10,5 @@
 
 ## 刚开始的草稿，很有意思。
 
-![alt text](image.png)  
-![alt text](原型.jpg)
+<img src="image.png" width="300">
+<img src="原型.jpg" width="300">
