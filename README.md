@@ -8,7 +8,7 @@
 邮箱📧：liyinghong163163@163.com  
 微信💬：thewechat123456  
 
-## 刚开始的草稿，很有意思。
+## 刚开始的草稿
 
 <img src="image.png" width="300">
 <img src="原型.jpg" width="300">
